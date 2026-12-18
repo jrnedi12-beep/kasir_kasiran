@@ -1,7 +1,7 @@
 [app]
 title = Kasir CLI
-package.name = kasirfarsya
-package.domain = org.kasirfarsya
+package.name = kasirjunaidi
+package.domain = org.kasirjunaidi
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
